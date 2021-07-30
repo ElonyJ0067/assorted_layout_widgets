@@ -1,0 +1,26 @@
+name: assorted_layout_widgets
+description: Widgets like SideBySide, ColumnSuper, RowSuper, FitHorizontally, Box, WrapSuper, TextOneLine, Delayed, Pad, ButtonBarSuper, NormalizedOverflowBox, showDialogSuper etc.
+version: 12.0.0-dev.0
+homepage: https://github.com/marcglasberg/assorted_layout_widgets
+# author: Marcelo Glasberg <marcglasberg@gmail.com>
+topics:
+  - widgets
+  - layout
+  - ui
+  - keyboard
+  - button
+
+environment:
+  sdk: '>=3.9.2 <4.0.0'
+  flutter: ">=3.35.6"
+
+dependencies:
+  clock: ^1.1.0
+  flutter:
+    sdk: flutter
+  matrix4_transform: ^4.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  test: ^1.16.5
